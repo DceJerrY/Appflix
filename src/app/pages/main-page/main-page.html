@@ -1,0 +1,19 @@
+<p-fieldset>
+    <ng-template #header>
+        <div class="flex items-center gap-2 px-2">
+            <p-avatar image="assets/img/logo.png" shape="circle" />
+            <span class="font-bold">AppFlix</span>
+        </div>
+    </ng-template>
+    <div class="flex">
+        <shared-menu />
+        <p-divider layout="vertical" />
+        <div class="w-80 flex-1">
+            <h1 class="text-center text-3xl font-bold underline">
+                Bienvenidos Appflix
+            </h1>
+            <router-outlet />
+        </div>
+    </div>
+
+</p-fieldset>

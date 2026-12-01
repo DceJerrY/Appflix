@@ -1,0 +1,56 @@
+<div class="flex">
+
+    <div class="text-center">
+        <p-card>
+            <ng-template #header>
+                <img alt="Card" class="w-full" [src]="infoCard()?.poster" />
+            </ng-template>
+            <ng-template #title> <strong>{{infoCard()?.name}}</strong></ng-template>
+        </p-card>
+    </div>
+    <p-divider layout="vertical" />
+    <div class="w-full">
+        <p-tabs value="0">
+            <p-tablist>
+                <p-tab value="0">Descripción</p-tab>
+                <p-tab value="1">Temporadas</p-tab>
+            </p-tablist>
+            <p-tabpanels>
+                <p-tabpanel value="0">
+                    <p class="m-0">
+                        {{infoCard()?.detail}}
+                    </p>
+                </p-tabpanel>
+                <p-tabpanel value="1">
+                    <div class="m-0">
+                        <p-floatlabel variant="on">
+                            <p-select [options]="infoCard()?.seasons" optionValue="season_number" optionLabel="name"
+                                filter]="true" filterBy="periodo" [showClear]="true" fluid [ngModel]="idTemp()"
+                                (onChange)="selected($event.value)" />
+                            <label>Temporada</label>
+                        </p-floatlabel>
+                    </div>
+                    <p-divider />
+                    <div>
+                        <p>
+                            {{infoCard()?.seasons[idTemp()-1].overview}}
+                        </p>
+                        <hr />
+                        <h2 class="text-center text-3xl">
+                            Episodios
+                        </h2>
+                        <hr />
+                        <div class="grid grid-cols-4 md:grid-cols-10 lg:grid-cols-14">
+                            @for (item of getEpisodes(infoCard()?.seasons[idTemp()-1]!.episode_count); track item) {
+                            <p-button label="{{item}}" class="p-1" (click)="loadPage(idTemp(),item)"/>
+                            }
+                        </div>
+                        <hr />
+                        <iframe [src]="iframeUrl" width="100%" height="500" frameborder="0">
+                        </iframe>
+                    </div>
+                </p-tabpanel>
+            </p-tabpanels>
+        </p-tabs>
+    </div>
+</div>

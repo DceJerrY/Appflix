@@ -1,0 +1,13 @@
+<footer class="text-center">
+            <p-inputnumber  [ngModel]="inValuePage()" [showButtons]="true" [inputStyle]="{ width: '5rem' }"
+                buttonLayout="horizontal" spinnerMode="horizontal" [step]="1" [min]="1">
+                <ng-template #incrementbuttonicon >
+                    <span class="pi pi-plus"(click)="getpage()"></span>
+                </ng-template>
+                <ng-template #decrementbuttonicon >
+                    <span class="pi pi-minus" (click)="getpage()"></span>
+                </ng-template>
+            </p-inputnumber>
+            <p-divider />
+            Total Pagina : {{inValueTotalPage()}}
+        </footer>
