@@ -40,7 +40,7 @@
                             Episodios
                         </h2>
                         <hr />
-                        <div class="grid grid-cols-4 md:grid-cols-10 lg:grid-cols-14">
+                        <div class="grid grid-cols-4 md:grid-cols-5 lg:grid-cols-8">
                             @for (item of getEpisodes(infoCard()?.seasons[idTemp()-1]!.episode_count); track item) {
                             <p-button label="{{item}}" class="p-1" (click)="loadPage(idTemp(),item)"/>
                             }
