@@ -1,0 +1,26 @@
+<p-fieldset legend="Temp: {{temp}} - Episodio: {{ep}} - {{rxEpisodes.value()?.name}}">
+    <p class="m-0">
+        {{rxEpisodes.value()?.overview}}
+    </p>
+    <p-divider />
+    <p-tabs value="0">
+        <p-tablist>
+            <p-tab value="0">Videola</p-tab>
+            <p-tab value="1">Facilito</p-tab>
+        </p-tablist>
+        <p-tabpanels>
+            <p-tabpanel value="0">
+                <p class="m-0">
+                    <iframe [src]="loadPageVideoLa()" frameborder="0">
+                    </iframe>
+                </p>
+            </p-tabpanel>
+            <p-tabpanel value="1">
+                <p class="m-0">
+                    <iframe [src]="loadPageFacelity()" frameborder="0">
+                    </iframe>
+                </p>
+            </p-tabpanel>
+        </p-tabpanels>
+    </p-tabs>
+</p-fieldset>

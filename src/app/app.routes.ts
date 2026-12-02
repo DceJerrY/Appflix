@@ -11,11 +11,15 @@ export const routes: Routes = [
         children: [
             {
                 path: '',
-                loadComponent: () => import('./pages/series-page/series-page')
+                loadComponent: () => import('./pages/series/series-page/series-page')
             },
             {
                 path: 'view/:id',
-                loadComponent: () => import('./pages/view-serie-page/view-serie-page')
+                loadComponent: () => import('./pages/series/view-serie-page/view-serie-page')
+            },
+            {
+                path: 'watch/:id/:temp/:ep',
+                loadComponent: () => import('./pages/series/watch-serie-page/watch-serie-page')
             }
         ]
     },
@@ -25,7 +29,7 @@ export const routes: Routes = [
         children: [
             {
                 path: '',
-                loadComponent: () => import('./pages/movies-page/movies-page')
+                loadComponent: () => import('./pages/movies/movies-page/movies-page')
             }
         ]
     },
@@ -35,7 +39,7 @@ export const routes: Routes = [
         children: [
             {
                 path: '',
-                loadComponent: () => import('./pages/animes-page/animes-page')
+                loadComponent: () => import('./pages/animes/animes-page/animes-page')
             }
         ]
 

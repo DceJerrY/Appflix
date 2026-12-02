@@ -4,18 +4,19 @@ import { PrimengModule } from '../../PrimeNG/primeng-module';
 import { infoCardEntity } from '../../entitys/cards/cards-entity';
 import { DomSanitizer, SafeResourceUrl } from '@angular/platform-browser';
 import { environment } from '../../../environments/environment';
+import { RouterLink } from '@angular/router';
 
 @Component({
-  imports: [PrimengModule, FormsModule,],
+  imports: [PrimengModule, FormsModule, RouterLink],
   selector: 'info-card-component',
   styles: ``,
   templateUrl: './info-card-component.html',
 })
 export class InfoCardComponent {
-  private sanitizer = inject(DomSanitizer);
+
   infoCard = input<infoCardEntity>();
   idTemp = signal<number>(1)
-  iframeUrl!: SafeResourceUrl;
+
 
   selected(temp: number) {
     this.idTemp.update(() => temp);
@@ -25,9 +26,5 @@ export class InfoCardComponent {
     return Array.from({ length: count }, (_, i) => i + 1);
   }
 
-  loadPage(temp: number, cap: number) {
-    this.iframeUrl =
-      this.sanitizer.bypassSecurityTrustResourceUrl(`${environment.url_facility}${this.infoCard()!.id}/${temp}/${cap}`);
-  }
 
 }

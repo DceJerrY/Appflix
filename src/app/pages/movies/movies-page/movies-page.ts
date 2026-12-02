@@ -1,5 +1,5 @@
 import { Component } from '@angular/core';
-import { PrimengModule } from '../../PrimeNG/primeng-module';
+import { PrimengModule } from '../../../PrimeNG/primeng-module';
 
 @Component({
   imports: [PrimengModule],
