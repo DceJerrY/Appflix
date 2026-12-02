@@ -1,8 +1,8 @@
 import { Component, inject } from '@angular/core';
 import { rxResource } from '@angular/core/rxjs-interop';
 import { ActivatedRoute } from '@angular/router';
-import { InfoCardComponent } from '../../components/info-card-component/info-card-component';
-import { SeriesServices } from '../../services/series/series-services';
+import { InfoCardComponent } from '../../../components/info-card-component/info-card-component';
+import { SeriesServices } from '../../../services/series/series-services';
 
 @Component({
   imports: [InfoCardComponent],
