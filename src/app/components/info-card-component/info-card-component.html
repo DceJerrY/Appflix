@@ -42,9 +42,8 @@
                         <hr />
                         <div class="grid grid-cols-4 md:grid-cols-5 lg:grid-cols-8">
                             @for (item of getEpisodes(infoCard()?.seasons[idTemp()-1]!.episode_count); track item) {
-
-                            <a [routerLink]="['/series/watch', infoCard()?.id, idTemp(), item]" pButton class="w-full gap-4"
-                                [outlined]="true">
+                            <a [routerLink]="['/series/watch', infoCard()?.id, idTemp(), item]" pButton
+                                class="w-full gap-4" [outlined]="true">
                                 <span pButtonLabel>{{item}}</span>
                             </a>
                             }
