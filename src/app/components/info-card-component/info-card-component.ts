@@ -27,7 +27,7 @@ export class InfoCardComponent {
 
   loadPage(temp: number, cap: number) {
     this.iframeUrl =
-      this.sanitizer.bypassSecurityTrustResourceUrl(`${environment.url_video_la}${this.infoCard()!.id}/${temp}/${cap}`);
+      this.sanitizer.bypassSecurityTrustResourceUrl(`${environment.url_facility}${this.infoCard()!.id}/${temp}/${cap}`);
   }
 
 }
