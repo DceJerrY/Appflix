@@ -3,5 +3,7 @@ export const environment = {
     url_tmdb: 'https://api.themoviedb.org/3/',
     url_img:'https://image.tmdb.org/t/p/w500',
     url_video_la:'https://videoapi.la/e/tv/',
-    url_facility:'https://faciloitoplay.com/e/serie/'
+    url_facility:'https://facilitoplay.com/e/serie/'
 };
+
+
