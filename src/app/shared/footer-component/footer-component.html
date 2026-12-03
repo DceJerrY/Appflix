@@ -1,11 +1,11 @@
 <footer class="text-center">
-            <p-inputnumber  [ngModel]="inValuePage()" [showButtons]="true" [inputStyle]="{ width: '5rem' }"
+            <p-inputnumber (keydown.enter)="getpage(page.value)" #page [ngModel]="inValuePage()" [showButtons]="true" [inputStyle]="{ width: '5rem' }"
                 buttonLayout="horizontal" spinnerMode="horizontal" [step]="1" [min]="1">
                 <ng-template #incrementbuttonicon >
-                    <span class="pi pi-plus"(click)="getpage()"></span>
+                    <span class="pi pi-plus"(click)="getpage(page.value)"></span>
                 </ng-template>
                 <ng-template #decrementbuttonicon >
-                    <span class="pi pi-minus" (click)="getpage()"></span>
+                    <span class="pi pi-minus" (click)="getP(page.value)"></span>
                 </ng-template>
             </p-inputnumber>
             <p-divider />

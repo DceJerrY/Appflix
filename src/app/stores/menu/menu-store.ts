@@ -13,7 +13,7 @@ export class MenuStore {
     getMenu(){
         this.serviceMenu.getMenu().subscribe({
             next: (dataResult) => this._menu.update(()=> [...dataResult]),
-            error: (error)=> console.log
+            error: (error)=> console.log(error)
         })
     }
 }

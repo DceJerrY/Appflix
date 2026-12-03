@@ -1,3 +1,6 @@
 <p-fieldset legend="Series">
-    <cards-component [inCards]="rxCargaCard.value()" />
+    <search-component (outQuery)="searchSerie($event)"/>
+    <p-divider />
+    <cards-component [inCards]="store.series()!" />
+    <footer-component [inValuePage]="store.series()?.page" [inValueTotalPage]="store.series()?.total_page"  (outValuePage)="getPage($event)"/>
 </p-fieldset>
