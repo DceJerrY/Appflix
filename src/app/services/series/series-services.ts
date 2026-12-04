@@ -1,4 +1,4 @@
-import { HttpClient } from '@angular/common/http';
+import { HttpClient, HttpParams } from '@angular/common/http';
 import { inject, Service } from '@angular/core';
 import { map, Observable } from 'rxjs';
 import { environment } from '../../../environments/environment';
@@ -24,11 +24,25 @@ export class SeriesServices {
     }
 
     getSearchSeries(query: string, page: number = 1): Observable<CardsEntity> {
-
-
         return this.http.get<any>(`${environment.url_tmdb}search/tv`, {
             params: { query, page }
         }).pipe(
+            map(res => ({
+                page: res.page,
+                total_page: res.total_pages,
+                cards: res.results.map((serie: any): CardEntity => ({
+                    id: serie.id,
+                    name: serie.name,
+                    poster: `${environment.url_img}${serie.poster_path}`,
+                    detail: serie.overview
+                }))
+            }))
+        );
+    }
+
+    getSeriesByFilter(with_genres: string, page: number = 1): Observable<CardsEntity> {
+
+        return this.http.get<any>(`${environment.url_tmdb}discover/tv`, { params: { with_genres, page } }).pipe(
             map(res => ({
                 page: res.page,
                 total_page: res.total_pages,

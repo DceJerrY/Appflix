@@ -1,0 +1,6 @@
+<div class="flex item-end">
+    <p-inputgroup>
+        <p-multiselect [options]="inFilters()" [(ngModel)]="selectedGenres" placeholder="Seleciones los generos" optionLabel="name" [maxSelectedLabels]="10" display="chip" class="w-full md:w-80" />
+        <p-button label="Buscar" (click)=filterSerie()/>
+    </p-inputgroup>
+</div>

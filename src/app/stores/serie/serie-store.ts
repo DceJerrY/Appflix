@@ -26,5 +26,11 @@ export class SerieStore {
         })
     }
 
+      getSerieByFilter(filter:string, page:number =1){
+        this.service.getSeriesByFilter(filter, page).subscribe({
+            next: (dataResult) => this._series.update(()=> ({...dataResult})),
+            error: (error)=> console.log(error)
+        })
+    }
   
 }

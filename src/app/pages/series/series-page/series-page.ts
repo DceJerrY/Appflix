@@ -7,9 +7,12 @@ import { SearchComponent } from '../../../shared/search-component/search-compone
 import { SerieStore } from '../../../stores/serie/serie-store';
 import { FooterComponent } from '../../../shared/footer-component/footer-component';
 import { Nullable } from 'primeng/ts-helpers';
+import { FilterComponent } from '../../../shared/filter-component/filter-component';
+import { FilterServices } from '../../../services/filter/filter-services';
+import { rxResource } from '@angular/core/rxjs-interop';
 
 @Component({
-  imports: [PrimengModule, FormsModule, CardsComponent, SearchComponent, FooterComponent],
+  imports: [PrimengModule, FormsModule, CardsComponent, SearchComponent, FooterComponent, FilterComponent],
   selector: 'series-page',
   styles: ``,
   templateUrl: './series-page.html',
@@ -18,7 +21,14 @@ export default class SeriesPage {
 
   private effectSeries = inject(SeriesEffects);
   private search = signal<string | null>(null);
+  private filter = signal<string | null>(null);
+  private tab = signal<number>(0);
+  private service = inject(FilterServices);
   store = inject(SerieStore);
+
+  rxLoadFilter = rxResource({
+    stream: () => this.service.getFilters()
+  });
 
   searchSerie(query: string) {
     if (query != '') {
@@ -29,11 +39,30 @@ export default class SeriesPage {
     }
   }
 
+  filterSerie(idsGeneres: string) {
+    if (idsGeneres != '') {
+      this.filter.update(() => idsGeneres);
+      this.store.getSerieByFilter(idsGeneres);
+    } else {
+      this.store.getSeriesAll();
+    }
+  }
+
   getPage(page: Nullable<number>) {
-    if (this.search()) {
+    if (this.search() && this.tab() == 0) {
       this.store.getSeachSerie(this.search()!, Number(page));
+    }
+    else if (this.filter() && this.tab() == 1) {
+      this.store.getSerieByFilter(this.filter()!, Number(page));
     } else {
       this.store.getSeriesAll(page);
     }
   }
+
+
+  getTab(tab: number) {
+    this.tab.update(() => tab);
+  }
+
+
 }
