@@ -1,16 +1,19 @@
-import { Component, input } from '@angular/core';
+import { Component, inject, input } from '@angular/core';
+import { RouterLink } from '@angular/router';
 import { PrimengModule } from '../../PrimeNG/primeng-module';
 import { CardsEntity } from '../../entitys/cards/cards-entity';
-import { FooterComponent } from '../../shared/footer-component/footer-component';
-import { RouterLink } from '@angular/router';
+import { SeriesServices } from '../../services/series/series-services';
 
 @Component({
-  imports: [PrimengModule, FooterComponent, RouterLink],
+  imports: [PrimengModule, RouterLink],
   selector: 'cards-component',
   styles: ``,
   templateUrl: './cards-component.html',
 })
 export class CardsComponent {
-
+  private service = inject(SeriesServices);
   inCards = input<CardsEntity>();
+
+
+
 }

@@ -5,6 +5,7 @@ import { CardModule } from 'primeng/card';
 import { DividerModule } from 'primeng/divider';
 import { FieldsetModule } from 'primeng/fieldset';
 import { FloatLabelModule } from 'primeng/floatlabel';
+import { InputGroupModule } from 'primeng/inputgroup';
 import { InputNumberModule } from 'primeng/inputnumber';
 import { InputTextModule } from 'primeng/inputtext';
 import { PaginatorModule } from 'primeng/paginator';
@@ -21,6 +22,7 @@ import { TooltipModule } from 'primeng/tooltip';
     DividerModule,
     FieldsetModule,
     FloatLabelModule,
+    InputGroupModule,
     InputTextModule,
     InputNumberModule,
     SelectModule,

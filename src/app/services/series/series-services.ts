@@ -8,8 +8,27 @@ import { CardEntity, CardsEntity, EpisodeEntity, infoCardEntity, SeasonsEntity }
 export class SeriesServices {
     private http = inject(HttpClient);
 
-    getAllSeries(): Observable<CardsEntity> {
-        return this.http.get<any>(`${environment.url_tmdb}/discover/tv`).pipe(
+    getAllSeries(page: number = 1): Observable<CardsEntity> {
+        return this.http.get<any>(`${environment.url_tmdb}discover/tv`, { params: { page } }).pipe(
+            map(res => ({
+                page: res.page,
+                total_page: res.total_pages,
+                cards: res.results.map((serie: any): CardEntity => ({
+                    id: serie.id,
+                    name: serie.name,
+                    poster: `${environment.url_img}${serie.poster_path}`,
+                    detail: serie.overview
+                }))
+            }))
+        );
+    }
+
+    getSearchSeries(query: string, page: number = 1): Observable<CardsEntity> {
+
+
+        return this.http.get<any>(`${environment.url_tmdb}search/tv`, {
+            params: { query, page }
+        }).pipe(
             map(res => ({
                 page: res.page,
                 total_page: res.total_pages,

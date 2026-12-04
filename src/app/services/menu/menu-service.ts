@@ -5,7 +5,7 @@ import { Observable, of } from 'rxjs';
 @Service()
 export class MenuService {
 
-    private _menu: MenuItem[] = [       
+    private _menu: MenuItem[] = [
         {
             label: 'Animes',
             icon: 'pi pi-cloud',
@@ -24,12 +24,16 @@ export class MenuService {
                 {
                     label: 'Todas',
                     icon: 'pi pi-desktop',
-                    routerLink: '/series/'
+                    command: () => {
+                        window.location.href = '/series';
+                    }
                 },
                 {
                     label: 'Series Biblicas',
                     icon: 'pi pi-desktop',
-                    routerLink: '/series/biblicas'
+                     command: () => {
+                        window.location.href = '/series/biblicas';
+                    }
                 },
             ]
         },
