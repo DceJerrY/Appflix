@@ -21,6 +21,8 @@ export default class SeriesPage {
 
   private effectSeries = inject(SeriesEffects);
   private search = signal<string | null>(null);
+  private filter = signal<string | null>(null);
+  private tab = signal<number>(0);
   private service = inject(FilterServices);
   store = inject(SerieStore);
 
@@ -37,20 +39,30 @@ export default class SeriesPage {
     }
   }
 
-  getPage(page: Nullable<number>) {
-    if (this.search()) {
-      this.store.getSeachSerie(this.search()!, Number(page));
-    } else {
-      this.store.getSeriesAll(page);
-    }
-  }
-
-  filterSerie(idsGeneres:string) {
+  filterSerie(idsGeneres: string) {
     if (idsGeneres != '') {
-      this.search.update(() => idsGeneres);
+      this.filter.update(() => idsGeneres);
       this.store.getSerieByFilter(idsGeneres);
     } else {
       this.store.getSeriesAll();
     }
   }
+
+  getPage(page: Nullable<number>) {
+    if (this.search() && this.tab() == 0) {
+      this.store.getSeachSerie(this.search()!, Number(page));
+    }
+    else if (this.filter() && this.tab() == 1) {
+      this.store.getSerieByFilter(this.filter()!, Number(page));
+    } else {
+      this.store.getSeriesAll(page);
+    }
+  }
+
+
+  getTab(tab: number) {
+    this.tab.update(() => tab);
+  }
+
+
 }

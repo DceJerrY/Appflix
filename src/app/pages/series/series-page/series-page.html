@@ -1,8 +1,8 @@
 <p-fieldset legend="Series">
     <p-tabs value="0">
         <p-tablist>
-            <p-tab value="0">Buscador</p-tab>
-            <p-tab value="1">Filtros x Generos</p-tab>
+            <p-tab value="0" (click)="getTab(0)">Buscador</p-tab>
+            <p-tab value="1" (click)="getTab(1)">Filtros x Generos</p-tab>
         </p-tablist>
         <p-tabpanels>
             <p-tabpanel value="0">
