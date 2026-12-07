@@ -13,6 +13,7 @@ import { SeriesServices } from '../../services/series/series-services';
 export class CardsComponent {
   private service = inject(SeriesServices);
   inCards = input<CardsEntity>();
+  inUrl = input<string>();
 
 
 

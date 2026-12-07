@@ -23,11 +23,13 @@ export default class SeriesPage {
   private search = signal<string | null>(null);
   private filter = signal<string | null>(null);
   private tab = signal<number>(0);
+  private tv = signal<string>("tv");
   private service = inject(FilterServices);
   store = inject(SerieStore);
+  url = signal<string>("/series/view")
 
   rxLoadFilter = rxResource({
-    stream: () => this.service.getFilters()
+    stream: () => this.service.getFilters(this.tv())
   });
 
   searchSerie(query: string) {

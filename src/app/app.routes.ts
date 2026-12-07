@@ -30,6 +30,10 @@ export const routes: Routes = [
             {
                 path: '',
                 loadComponent: () => import('./pages/movies/movies-page/movies-page')
+            },
+            {
+                path: 'view/:id',
+                loadComponent: () => import('./pages/movies/view-movie-page/view-movie-page')
             }
         ]
     },

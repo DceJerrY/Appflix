@@ -7,7 +7,9 @@ import { environment } from '../../../environments/environment';
 export class FilterServices {
     private http = inject(HttpClient);
 
-    getFilters(){
-        return this.http.get<FilterEntity>(`${environment.url_tmdb}genre/tv/list`)
+    getFilters(tipo:string){
+        return this.http.get<FilterEntity>(`${environment.url_tmdb}genre/${tipo}/list`)
     }
+
+    
 }

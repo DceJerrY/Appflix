@@ -19,7 +19,7 @@
         </p-tabpanels>
     </p-tabs>
     <p-divider />
-    <cards-component [inCards]="store.series()!" />
+    <cards-component [inUrl]="this.url()" [inCards]="store.series()!" />
     <shared-footer [inValuePage]="store.series()?.page" [inValueTotalPage]="store.series()?.total_page"
         (outValuePage)="getPage($event)" />
 </p-fieldset>
