@@ -2,6 +2,7 @@ import { NgModule } from '@angular/core';
 import { AvatarModule } from 'primeng/avatar';
 import { ButtonModule } from 'primeng/button';
 import { CardModule } from 'primeng/card';
+import { DrawerModule } from 'primeng/drawer';
 import { DividerModule } from 'primeng/divider';
 import { FieldsetModule } from 'primeng/fieldset';
 import { FloatLabelModule } from 'primeng/floatlabel';
@@ -20,6 +21,7 @@ import { TooltipModule } from 'primeng/tooltip';
     AvatarModule,
     ButtonModule,
     CardModule,
+    DrawerModule,
     DividerModule,
     FieldsetModule,
     FloatLabelModule,

@@ -5,7 +5,7 @@ import { Nullable } from 'primeng/ts-helpers';
 
 @Component({
   imports: [PrimengModule, FormsModule],
-  selector: 'footer-component',
+  selector: 'shared-footer',
   styles: ``,
   templateUrl: './footer-component.html',
 })

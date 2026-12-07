@@ -5,9 +5,27 @@
             <span class="font-bold">AppFlix</span>
         </div>
     </ng-template>
+    <!-- Botón hamburguesa solo móvil -->
+    <div class="md:hidden p-2">
+        <p-button icon="pi pi-bars" severity="secondary" [rounded]="true" [text]="true" (onClick)="visible.set(true)">
+        </p-button>
+    </div>
+
+    <!-- Drawer móvil -->
+    <p-drawer [visible]="visible()" (visibleChange)="visible.set($event)" header="Menú">
+        <shared-menu></shared-menu>
+    </p-drawer>
     <div class="flex">
-        <shared-menu />
-        <p-divider layout="vertical" />
+         <!-- Menú desktop -->
+        <div class="hidden md:block">
+            <shared-menu></shared-menu>
+        </div>
+
+        <p-divider
+            class="hidden md:block"
+            layout="vertical">
+        </p-divider>
+
         <div class="w-80 flex-1">
             <h1 class="text-center text-3xl font-bold underline">
                 Bienvenidos Appflix
@@ -15,5 +33,4 @@
             <router-outlet />
         </div>
     </div>
-
 </p-fieldset>

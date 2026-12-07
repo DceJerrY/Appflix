@@ -12,7 +12,7 @@ interface City {
 
 @Component({
   imports: [PrimengModule, FormsModule],
-  selector: 'filter-component',
+  selector: 'shared-filter',
   styles: ``,
   templateUrl: './filter-component.html',
 })

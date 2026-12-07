@@ -7,12 +7,12 @@
         <p-tabpanels>
             <p-tabpanel value="0">
                 <div class="m-0">
-                    <search-component (outQuery)="searchSerie($event)" />
+                    <shared-search (outQuery)="searchSerie($event)" />
                 </div>
             </p-tabpanel>
             <p-tabpanel value="1">
                 <div class="m-0">
-                    <filter-component [inFilters]="rxLoadFilter.value()?.genres"
+                    <shared-filter [inFilters]="rxLoadFilter.value()?.genres"
                         (outSelectedGeneres)="filterSerie($event)" />
                 </div>
             </p-tabpanel>
@@ -20,6 +20,6 @@
     </p-tabs>
     <p-divider />
     <cards-component [inCards]="store.series()!" />
-    <footer-component [inValuePage]="store.series()?.page" [inValueTotalPage]="store.series()?.total_page"
+    <shared-footer [inValuePage]="store.series()?.page" [inValueTotalPage]="store.series()?.total_page"
         (outValuePage)="getPage($event)" />
 </p-fieldset>
