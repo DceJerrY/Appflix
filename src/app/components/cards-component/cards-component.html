@@ -7,7 +7,7 @@
                 <img alt="Card" class="w-full" [src]="card.poster" />
             </ng-template>
             <ng-template #title>
-                <a [routerLink]="['/series/view', card.id]" pButton class="w-full " [outlined]="true">
+                <a [routerLink]="[this.inUrl(), card.id]" pButton class="w-full " [outlined]="true">
                     <span pButtonLabel>{{card.name}}</span>
                 </a>
             </ng-template>

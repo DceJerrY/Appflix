@@ -4,7 +4,7 @@ import { ActivatedRoute } from '@angular/router';
 import { rxResource } from '@angular/core/rxjs-interop';
 import { PrimengModule } from '../../../PrimeNG/primeng-module';
 import { DomSanitizer, SafeResourceUrl } from '@angular/platform-browser';
-import { environment } from '../../../../environments/environment.development';
+import { environment } from '../../../../environments/environment';
 
 @Component({
   imports: [PrimengModule],
@@ -29,10 +29,10 @@ export default class WatchSeriePage {
 
   
   loadPageVideoLa():SafeResourceUrl {
-    return this.sanitizer.bypassSecurityTrustResourceUrl(`${environment.url_video_la}${this.id}/${this.temp}/${this.ep}`);
+    return this.sanitizer.bypassSecurityTrustResourceUrl(`${environment.url_video_la}tv/${this.id}/${this.temp}/${this.ep}`);
   }
 
   loadPageFacelity():SafeResourceUrl {
-    return this.sanitizer.bypassSecurityTrustResourceUrl(`${environment.url_facility}${this.id}/${this.temp}/${this.ep}`);
+    return this.sanitizer.bypassSecurityTrustResourceUrl(`${environment.url_facility}serie/${this.id}/${this.temp}/${this.ep}`);
   }
 }
