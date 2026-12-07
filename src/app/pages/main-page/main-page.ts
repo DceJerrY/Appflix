@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, signal } from '@angular/core';
 import { MenuComponent } from '../../shared/menu-component/menu-component';
 import { RouterOutlet } from '@angular/router';
 import { PrimengModule } from '../../PrimeNG/primeng-module';
@@ -9,4 +9,6 @@ import { PrimengModule } from '../../PrimeNG/primeng-module';
   styles: ``,
   templateUrl: './main-page.html',
 })
-export default class MainPage {}
+export default class MainPage {
+  visible = signal(false);
+}

@@ -4,7 +4,7 @@ import { SeriesServices } from '../../services/series/series-services';
 
 @Component({
   imports: [PrimengModule],
-  selector: 'search-component',
+  selector: 'shared-search',
   styles: ``,
   templateUrl: './search-component.html',
 })
