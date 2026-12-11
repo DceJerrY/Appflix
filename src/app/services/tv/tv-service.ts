@@ -36,7 +36,7 @@ export class TvService {
 
                     return {
                         id: feed.channel.toString(),
-                        name: channel?.name.toString(),
+                        name: `${channel?.name.toString()}-${channel?.country.toString()}`,
                         url: stream?.url.toString(),
                         logo: logo?.url.toString()
                     };
@@ -46,6 +46,12 @@ export class TvService {
             map((tvs: any[]) =>
                 tvs.filter(
                     (tv: any) => tv.name && tv.url
+                )
+            ),
+            map((tvs: any[]) =>
+                tvs.filter(
+                    (tv, index, self) =>
+                        index === self.findIndex(t => t.id === tv.id)
                 )
             )
         );

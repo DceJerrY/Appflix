@@ -2,10 +2,20 @@
     <div class="flex">
         <div class="w-full h-120"><video #videoPlayer controls autoplay class="w-full h-full rounded-lg"></video></div>
         <p-divider layout="vertical" />
-        <div class="card flex justify-center">
-            <p-listbox [options]="this.rxLoadChannel.value()!" [checkmark]="true"
-                (onChange)="seleccionarCanal($event.value)" optionLabel="name" [filter]="true" scrollHeight="250px"
-                class="w-full h-full md:w-56" />
+        <div class="card flex justify-content-center align-items-center">
+            <p-listbox 
+            [options]="this.rxLoadChannel.value()!" 
+            optionLabel="name" class="w-full md:w-56" 
+            [listStyle]="{ 'max-height': '25rem' }"
+            filter="true" (onChange)="seleccionarCanal($event.value)">
+                <ng-template let-tv pTemplate="item">
+                    <div class="flex align-items-center gap-2">
+                        <p-avatar [image]="tv.logo" shape="circle" size="normal">
+                        </p-avatar>
+                        <span>{{ tv.name }}</span>
+                    </div>
+                </ng-template>
+            </p-listbox>
         </div>
     </div>
 </p-fieldset>
