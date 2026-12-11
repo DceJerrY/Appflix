@@ -16,19 +16,18 @@
         <shared-menu></shared-menu>
     </p-drawer>
     <div class="flex">
-         <!-- Menú desktop -->
+        <!-- Menú desktop -->
         <div class="hidden md:block">
             <shared-menu></shared-menu>
         </div>
 
-        <p-divider
-            class="hidden md:block"
-            layout="vertical">
+        <p-divider class="hidden md:block" layout="vertical">
         </p-divider>
 
         <div class="w-80 flex-1 ">
-            {{this.service.getTvs() | json}}
-            <hr/>
+            <video #videoPlayer controls autoplay width="100%">
+            </video>
+            <hr />
             <h1 class="text-center text-3xl font-bold underline">
                 Bienvenidos Appflix
             </h1>
