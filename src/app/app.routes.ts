@@ -3,7 +3,23 @@ import { Routes } from '@angular/router';
 export const routes: Routes = [
     {
         path: '',
-        loadComponent: () => import('./pages/main-page/main-page')
+        loadComponent: () => import('./pages/main-page/main-page'),
+        children: [
+            {
+                path: '',
+                loadComponent: () => import('./pages/tvs/view-tvs-page/view-tvs-page')
+            }
+        ]
+    },
+    {
+        path: 'channel',
+        loadComponent: () => import('./pages/main-page/main-page'),
+        children: [
+            {
+                path: '',
+                loadComponent: () => import('./pages/tvs/view-tvs-page/view-tvs-page')
+            }
+        ]
     },
     {
         path: 'series',
@@ -50,6 +66,6 @@ export const routes: Routes = [
     },
     {
         path: '**',
-        redirectTo: ''
+        redirectTo: 'channel'
     },
 ];

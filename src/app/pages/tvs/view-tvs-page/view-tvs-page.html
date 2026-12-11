@@ -1,0 +1,11 @@
+<p-fieldset legend="Televisión Online">
+    <div class="flex">
+        <div class="w-full h-120"><video #videoPlayer controls autoplay class="w-full h-full rounded-lg"></video></div>
+        <p-divider layout="vertical" />
+        <div class="card flex justify-center">
+            <p-listbox [options]="this.rxLoadChannel.value()!" [checkmark]="true"
+                (onChange)="seleccionarCanal($event.value)" optionLabel="name" [filter]="true" scrollHeight="250px"
+                class="w-full h-full md:w-56" />
+        </div>
+    </div>
+</p-fieldset>

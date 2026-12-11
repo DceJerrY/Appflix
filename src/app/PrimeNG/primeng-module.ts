@@ -9,6 +9,7 @@ import { FloatLabelModule } from 'primeng/floatlabel';
 import { InputGroupModule } from 'primeng/inputgroup';
 import { InputNumberModule } from 'primeng/inputnumber';
 import { InputTextModule } from 'primeng/inputtext';
+import { ListboxModule } from 'primeng/listbox';
 import { MultiSelectModule } from 'primeng/multiselect';
 import { PaginatorModule } from 'primeng/paginator';
 import { PanelMenuModule } from 'primeng/panelmenu';
@@ -25,6 +26,7 @@ import { TooltipModule } from 'primeng/tooltip';
     DividerModule,
     FieldsetModule,
     FloatLabelModule,
+    ListboxModule,
     MultiSelectModule,
     InputGroupModule,
     InputTextModule,

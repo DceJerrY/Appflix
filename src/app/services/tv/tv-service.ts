@@ -1,12 +1,55 @@
 import { HttpClient } from '@angular/common/http';
 import { inject, Service } from '@angular/core';
+import { forkJoin, map, Observable } from 'rxjs';
+import { TvEntity } from '../../entitys/tv/tv-entity';
 
 @Service()
 export class TvService {
     private http = inject(HttpClient);
 
-    getTvs(){
-        //return this.http.get<any>('https://iptv-org.github.io/api/channels.json');
-        return this.http.get<any>('https://iptv-org.github.io/api/channels.json');
+    getTvs(): Observable<TvEntity[]> {
+        return forkJoin({
+            channels: this.http.get<any>('https://iptv-org.github.io/api/channels.json'),
+            feeds: this.http.get<any>('https://iptv-org.github.io/api/feeds.json'),
+            streams: this.http.get<any>('https://iptv-org.github.io/api/streams.json'),
+            logos: this.http.get<any>('https://iptv-org.github.io/api/logos.json')
+        }).pipe(
+            map(({ channels, feeds, streams, logos }) => {
+
+                const spanishChannels = feeds.filter(
+                    (feed: any) => feed.languages?.includes('spa')
+                );
+
+                return spanishChannels.map((feed: any) => {
+
+                    const stream = streams.find(
+                        (s: any) => s.channel === feed.channel
+                    );
+
+                    const channel = channels.find(
+                        (f: any) => f.id === feed.channel
+                    );
+
+                    const logo = logos.find(
+                        (l: any) => l.channel === feed.channel
+                    )
+
+                    return {
+                        id: feed.channel.toString(),
+                        name: channel?.name.toString(),
+                        url: stream?.url.toString(),
+                        logo: logo?.url.toString()
+                    };
+                });
+
+            }),
+            map((tvs: any[]) =>
+                tvs.filter(
+                    (tv: any) => tv.name && tv.url
+                )
+            )
+        );
     }
+
+
 }
