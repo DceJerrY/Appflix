@@ -28,12 +28,10 @@ export default class ViewMoviePage {
 
    
   loadPageVideoLa():SafeResourceUrl {
-    console.log(`${environment.url_video_la}/movie/${this.id}`);
     return this.sanitizer.bypassSecurityTrustResourceUrl(`${environment.url_video_la}movie/${this.id}`);
   }
 
   loadPageFacelity():SafeResourceUrl {
-    console.log(`${environment.url_facility}pelicula/${this.id}`);
     return this.sanitizer.bypassSecurityTrustResourceUrl(`${environment.url_facility}pelicula/${this.id}`);
   }
 }
