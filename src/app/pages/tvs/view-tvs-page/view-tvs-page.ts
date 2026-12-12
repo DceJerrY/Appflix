@@ -16,7 +16,7 @@ export default class ViewTvsPage {
   private service = inject(TvService);
 
   rxLoadChannel = rxResource({
-    stream: () => this.service.getTvs()
+    stream: () => this.service.listChannel()
   })
 
   videoPlayer = viewChild.required<ElementRef<HTMLVideoElement>>('videoPlayer');
