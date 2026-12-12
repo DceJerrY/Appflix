@@ -10,6 +10,14 @@ export const SERIES_ROUTES: Routes = [
                 loadComponent: () => import('../../pages/series/series-page/series-page')
             },
             {
+                path: 'biblicas',
+                loadComponent: () => import('../../pages/series/religion-page/religion-page')
+            },
+            {
+                path: 'biblicas/view/:id',
+                loadComponent: () => import('../../pages/series/view-religion-page/view-religion-page')
+            },
+            {
                 path: 'view/:id',
                 loadComponent: () => import('../../pages/series/view-serie-page/view-serie-page')
             },

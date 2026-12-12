@@ -3,7 +3,7 @@ import { environment } from '../../environments/environment';
 
 export const tokenInterceptor: HttpInterceptorFn = (req, next) => {
 
-  if (req.url.startsWith('https://iptv-org.github.io')) {
+  if (req.url.startsWith('https://iptv-org.github.io') || req.url.startsWith('https://seriesbiblicas.net/')) {
     return next(req);
   }
   

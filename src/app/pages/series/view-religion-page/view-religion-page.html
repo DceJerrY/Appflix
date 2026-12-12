@@ -1,0 +1,44 @@
+<p-divider />
+<div class="flex">
+    <div class="text-center w-2/4">
+        <p-card>
+            <ng-template #header>
+                <img alt="Card" [src]="rxInfoCard.value()?.poster" />
+            </ng-template>
+            <ng-template #title> <strong>{{rxInfoCard.value()?.name}}</strong></ng-template>
+        </p-card>
+        <div class="m-0">
+            <p-floatlabel variant="on">
+                <p-select [options]="rxInfoCard.value()?.seasons!" optionValue="season_number" optionLabel="name"
+                    filter]="true" filterBy="periodo" [showClear]="true" fluid [ngModel]="idTemp()"
+                    (onChange)="selected($event.value)" />
+                <label>Temporada</label>
+            </p-floatlabel>
+        </div>
+        <p-divider />
+        <div>
+            <p>
+                {{rxInfoCard.value()?.seasons[idTemp()-1].overview}}
+            </p>
+            <hr />
+            <h2 class="text-center text-3xl">
+                Episodios
+            </h2>
+            <hr />
+            <div class="grid grid-cols-4 md:grid-cols-5 lg:grid-cols-8">
+                @for (item of getepisodesSortedByNumber(idTemp()-1) ; track item) {
+                <button (click)="setUrlVideo(item.embed)" target="_blank" pButton class="w-full gap-4"
+                    [outlined]="true">
+                    <span pButtonLabel>{{item.number}}</span>
+                </button>
+                }
+            </div>
+        </div>
+    </div>
+    <p-divider layout="vertical" class="mx-4"></p-divider>
+    <div class="w-full">
+        <iframe [src]="loadPageVideoLa()" style="width: 100%; aspect-ratio: 16/9; border: 0" frameborder="0"
+            allowfullscreen allow="fullscreen">
+        </iframe>
+    </div>
+</div>

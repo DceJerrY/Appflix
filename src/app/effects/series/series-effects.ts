@@ -1,6 +1,5 @@
 import { effect, inject, Service } from '@angular/core';
 import { SerieStore } from '../../stores/serie/serie-store';
-import { ActivatedRoute } from '@angular/router';
 
 @Service()
 export class SeriesEffects {

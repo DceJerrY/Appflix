@@ -1,0 +1,95 @@
+{
+    "id": 44416,
+    "name": "La vida de Job",
+    "poster": "https://i.imgur.com/u06gLtx.jpeg",
+    "detail": "Subtitulada",
+    "seasons": [
+        {
+            "name": "Temporada 1",
+            "overview": "",
+            "season_number": 1,
+            "episodes": [
+                {
+                    "number": 1,
+                    "embed": "https://ok.ru/videoembed/10381591579247"
+                },
+                {
+                    "number": 2,
+                    "embed": "https://ok.ru/videoembed/10437525113455"
+                },
+                {
+                    "number": 3,
+                    "embed": "https://ok.ru/videoembed/10388362496623"
+                },
+                {
+                    "number": 4,
+                    "embed": "https://ok.ru/videoembed/10407580535407"
+                },
+                {
+                    "number": 5,
+                    "embed": "https://ok.ru/videoembed/10411220077167"
+                },
+                {
+                    "number": 6,
+                    "embed": "https://ok.ru/videoembed/10434178452079"
+                },
+                {
+                    "number": 7,
+                    "embed": "https://ok.ru/videoembed/10437099326063"
+                },
+                {
+                    "number": 8,
+                    "embed": "https://ok.ru/videoembed/10454994193007"
+                },
+                {
+                    "number": 9,
+                    "embed": "https://ok.ru/videoembed/10458523372143"
+                },
+                {
+                    "number": 10,
+                    "embed": "https://ok.ru/videoembed/10478547307119"
+                },
+                {
+                    "number": 11,
+                    "embed": "https://ok.ru/videoembed/10482033691247"
+                },
+                {
+                    "number": 12,
+                    "embed": "https://ok.ru/videoembed/10501553982063"
+                },
+                {
+                    "number": 13,
+                    "embed": "https://ok.ru/videoembed/10505842199151"
+                },
+                {
+                    "number": 14,
+                    "embed": "https://ok.ru/videoembed/10510062389871"
+                },
+                {
+                    "number": 15,
+                    "embed": "https://ok.ru/videoembed/10527749245551"
+                },
+                {
+                    "number": 16,
+                    "embed": "https://ok.ru/videoembed/10532009478767"
+                },
+                {
+                    "number": 17,
+                    "embed": "https://ok.ru/videoembed/10547188927087"
+                },
+                {
+                    "number": 18,
+                    "embed": "https://ok.ru/videoembed/10553158142575"
+                },
+                {
+                    "number": 19,
+                    "embed": "https://ok.ru/videoembed/10555593329263"
+                },
+                {
+                    "number": 20,
+                    "embed": "https://ok.ru/videoembed/10557181397615"
+                }
+            ]
+        }
+    ]
+}

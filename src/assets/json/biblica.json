@@ -1,97 +1,120 @@
-[
-    {
-        "id": 44059,
-        "name": "Amor en Ruinas", 
-        "url_img" : "https://i.imgur.com/H2s1lCe.jpeg"
-    },
-    {
-        "id": 44401,
-        "name": "Pablo el Apóstol", 
-        "url_img" : "https://i.imgur.com/H2s1lCe.jpeg"
-    },
-    {
-        "id": 44411,
-        "name": "La reina de Persia", 
-        "url_img" : "https://i.imgur.com/H2s1lCe.jpeg"
-    },
-    {
-        "id": 46284,
-        "name": "El Señor y la Sierva", 
-        "url_img" : "https://i.imgur.com/H2s1lCe.jpeg"
-    },
-    {
-        "id": 44416,
-        "name": "La vida de Job", 
-        "url_img" : "https://i.imgur.com/H2s1lCe.jpeg"
-    },
-    {
-        "id": 44739,
-        "name": "Reyes", 
-        "url_img" : "https://i.imgur.com/H2s1lCe.jpeg"
-    },
-    {
-        "id": 44744,
-        "name": "Jesus", 
-        "url_img" : "https://i.imgur.com/H2s1lCe.jpeg"
-    },
-    {
-        "id": 44746,
-        "name": "Los 10 Mandamientos", 
-        "url_img" : "https://i.imgur.com/H2s1lCe.jpeg"
-    },
-    {
-        "id": 44749,
-        "name": "La Tierra Prometida", 
-        "url_img" : "https://i.imgur.com/H2s1lCe.jpeg"
-    },
-    {
-        "id": 44752,
-        "name": "El Rico y Lazaro", 
-        "url_img" : "https://i.imgur.com/H2s1lCe.jpeg"
-    },
-    {
-        "id": 44754,
-        "name": "Jezabel", 
-        "url_img" : "https://i.imgur.com/H2s1lCe.jpeg"
-    },
-    {
-        "id": 44757,
-        "name": "Génesis", 
-        "url_img" : "https://i.imgur.com/H2s1lCe.jpeg"
-    },
-    {
-        "id": 44759,
-        "name": "Apocalipsis", 
-        "url_img" : "https://i.imgur.com/H2s1lCe.jpeg"
-    },
-    {
-        "id": 45805,
-        "name": "Los Milagros de Jesus", 
-        "url_img" : "https://i.imgur.com/H2s1lCe.jpeg"
-    },
-    {
-        "id": 45809,
-        "name": "Rey David", 
-        "url_img" : "https://i.imgur.com/H2s1lCe.jpeg"
-    },
-    {
-        "id": 45813,
-        "name": "Sansón y Dalila", 
-        "url_img" : "https://i.imgur.com/H2s1lCe.jpeg"
-    },
-    {
-        "id": 45817,
-        "name": "José de Egipto", 
-        "url_img" : "https://i.imgur.com/H2s1lCe.jpeg"
-    },
-    {
-        "id": 45993,
-        "name": "Ben-Hur", 
-        "url_img" : "https://i.imgur.com/H2s1lCe.jpeg"
-    },
-    {
-        "id": 47202,
-        "name": "Super Libro", 
-        "url_img" : "https://i.imgur.com/H2s1lCe.jpeg"
-    }
-]
+{
+    "page": 1,
+    "total_page": 1,
+    "cards": [
+        {
+            "id": 47202,
+            "name": "Super Libro",
+            "poster": "https://seriesbiblicas.net/wp-content/uploads/2023/01/Super-Libro-Header.jpg",
+            "detail": "Para niños"
+        },
+        {
+            "id": 44757,
+            "name": "Génesis",
+            "poster": "https://i.imgur.com/Q8jdpKT.jpeg",
+            "detail": "el Principio de la Creación hasta la historia de José y sus hermanos"
+        },
+        {
+            "id": 45817,
+            "name": "José de Egipto",
+            "poster": "https://i.imgur.com/YSkQVmw.jpeg",
+            "detail": "La historia de josé y sus hermanos"
+        },
+        {
+            "id": 44416,
+            "name": "La vida de Job",
+            "poster": "https://i.imgur.com/u06gLtx.jpeg",
+            "detail": "Subtitulada"
+        },
+        {
+            "id": 44746,
+            "name": "Los 10 Mandamientos",
+            "poster": "https://i.imgur.com/SWLD7MF.jpeg",
+            "detail": "exodos"
+        },
+        {
+            "id": 44749,
+            "name": "La Tierra Prometida",
+            "poster": "https://i.imgur.com/4rjsmBD.png",
+            "detail": "La tierra prometida a los hijos de Israel"
+        },
+        {
+            "id": 45813,
+            "name": "Sansón y Dalila",
+            "poster": "https://i.imgur.com/O9yAGat.jpeg",
+            "detail": "Historia de Sansón y Dalila"
+        },
+        {
+            "id": 44739,
+            "name": "Reyes",
+            "poster": "https://i.imgur.com/igRKB01.jpeg",
+            "detail": "La Historia de los Reyes de Israel y Judá"
+        },
+        {
+            "id": 45809,
+            "name": "Rey David",
+            "poster": "https://i.imgur.com/5K54VGw.jpeg",
+            "detail": "La hisoria del Rey David y su hijo Salomón"
+        },
+        {
+            "id": 44754,
+            "name": "Jezabel",
+            "poster": "https://i.imgur.com/WtXla44.jpeg",
+            "detail": "jezabel"
+        },
+        {
+            "id": 44411,
+            "name": "La reina de Persia",
+            "poster": "https://i.imgur.com/LPHa8a6.jpeg",
+            "detail": "La reina de Persia"
+        },
+        {
+            "id": 44744,
+            "name": "Jesus",
+            "poster": "https://i.imgur.com/msuIGO8.jpeg",
+            "detail": "La vida de Jesús"
+        },
+        {
+            "id": 45805,
+            "name": "Los Milagros de Jesus",
+            "poster": "https://i.imgur.com/p3HLwP3.jpeg",
+            "detail": "Subtitulada"
+        },
+        {
+            "id": 44752,
+            "name": "El Rico y Lazaro",
+            "poster": "https://i.imgur.com/I5OyHbg.jpeg",
+            "detail": "El rico y Lazaro"
+        },
+        {
+            "id": 45993,
+            "name": "Ben-Hur",
+            "poster": "https://i.imgur.com/nfNXO4c.jpeg",
+            "detail": "Subtitulada"
+        },
+        {
+            "id": 44401,
+            "name": "Pablo el Apóstol",
+            "poster": "https://i.imgur.com/UfFNTVv.jpeg",
+            "detail": "La vida de Pablo el Apóstol"
+        },
+        {
+            "id": 44759,
+            "name": "Apocalipsis",
+            "poster": "http://seriesbiblicas.net/wp-content/uploads/2018/05/apocalipsis-header.jpg",
+            "detail": "Apocalipsis"
+        },
+        {
+            "id": 44059,
+            "name": "Amor en Ruinas",
+            "poster": "https://i.imgur.com/Ie1CcVR.jpeg",
+            "detail": "Subtitulada"
+        },
+        {
+            "id": 46284,
+            "name": "El Señor y la Sierva",
+            "poster": "https://i.imgur.com/DbWSytX.jpeg",
+            "detail": "La reina de Persia"
+        }
+    ]
+}
