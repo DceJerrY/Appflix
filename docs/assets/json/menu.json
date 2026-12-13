@@ -6,7 +6,7 @@
             {
                 "label": "Latanime",
                 "icon": "pi pi-list",
-                "url": "#/animes/latanime"
+                "url": "./#/animes/latanime"
             }
         ]
     },
@@ -17,12 +17,12 @@
             {
                 "label": "Todas",
                 "icon": "pi pi-list",
-                "url": "#/series"
+                "url": "./#/series"
             },
             {
                 "label": "Series Biblicas",
                 "icon": "pi pi-list",
-                "url": "#/series/biblicas"
+                "url": "./#/series/biblicas"
             }
         ]
     },
@@ -33,7 +33,7 @@
             {
                 "label": "Todas",
                 "icon": "pi pi-list",
-                "url": "#/movies"
+                "url": "./#/movies"
             }
         ]
     },
