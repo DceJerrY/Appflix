@@ -40,6 +40,6 @@
     {
         "label": "Canales",
         "icon": "pi pi-list",
-        "url": "#/channels"
+        "url": "./#/channels"
     }
 ]
