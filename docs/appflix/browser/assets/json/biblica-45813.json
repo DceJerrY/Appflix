@@ -1,0 +1,87 @@
+{
+    "id": 45813,
+    "name": "Sansón y Dalila",
+    "poster": "https://i.imgur.com/O9yAGat.jpeg",
+    "detail": "Historia de Sansón y Dalila",
+    "seasons": [
+        {
+            "name": "Temporada 1",
+            "overview": "",
+            "season_number": 1,
+            "episodes": [
+                {
+                    "number": 1,
+                    "embed": "https://ok.ru/videoembed/6768287484664"
+                },
+                {
+                    "number": 2,
+                    "embed": "https://ok.ru/videoembed/6768326085368"
+                },
+                {
+                    "number": 3,
+                    "embed": "https://ok.ru/videoembed/6927892876024"
+                },
+                {
+                    "number": 4,
+                    "embed": "https://ok.ru/videoembed/6927895890680"
+                },
+                {
+                    "number": 5,
+                    "embed": "https://ok.ru/videoembed/6927899953912"
+                },
+                {
+                    "number": 6,
+                    "embed": "https://ok.ru/videoembed/6927905065720"
+                },
+                {
+                    "number": 7,
+                    "embed": "https://ok.ru/videoembed/6927906638584"
+                },
+                {
+                    "number": 8,
+                    "embed": "https://ok.ru/videoembed/6927908801272"
+                },
+                {
+                    "number": 9,
+                    "embed": "https://ok.ru/videoembed/6927910374136"
+                },
+                {
+                    "number": 10,
+                    "embed": "https://ok.ru/videoembed/6941057747704"
+                },
+                {
+                    "number": 11,
+                    "embed": "https://ok.ru/videoembed/6941058534136"
+                },
+                {
+                    "number": 12,
+                    "embed": "https://ok.ru/videoembed/6942591617784"
+                },
+                {
+                    "number": 13,
+                    "embed": "https://ok.ru/videoembed/6941059713784"
+                },
+                {
+                    "number": 14,
+                    "embed": "https://ok.ru/videoembed/6941062728440"
+                },
+                {
+                    "number": 15,
+                    "embed": "https://ok.ru/videoembed/6941063121656"
+                },
+                {
+                    "number": 16,
+                    "embed": "https://ok.ru/videoembed/6941063383800"
+                },
+                {
+                    "number": 17,
+                    "embed": "https://ok.ru/videoembed/6941063842552"
+                },
+                {
+                    "number": 18,
+                    "embed": "https://ok.ru/videoembed/6941064039160"
+                }
+            ]
+        }
+    ]
+}

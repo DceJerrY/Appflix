@@ -1,0 +1,299 @@
+{
+    "id": 47202,
+    "name": "Super Libro",
+    "poster": "https://seriesbiblicas.net/wp-content/uploads/2023/01/Super-Libro-Header.jpg",
+    "detail": "Para niños",
+    "seasons": [
+        {
+            "name": "Temporada 1",
+            "overview": "",
+            "season_number": 1,
+            "episodes": [
+                {
+                    "number": 13,
+                    "embed": "https://ok.ru/videoembed/2707053284040"
+                },
+                {
+                    "number": 12,
+                    "embed": "https://ok.ru/videoembed/2706985192136"
+                },
+                {
+                    "number": 11,
+                    "embed": "https://ok.ru/videoembed/2706979031752"
+                },
+                {
+                    "number": 10,
+                    "embed": "https://ok.ru/videoembed/2706941872840"
+                },
+                {
+                    "number": 9,
+                    "embed": "https://ok.ru/videoembed/2706941807304"
+                },
+                {
+                    "number": 8,
+                    "embed": "https://ok.ru/videoembed/2706917231304"
+                },
+                {
+                    "number": 7,
+                    "embed": "https://ok.ru/videoembed/2706902551240"
+                },
+                {
+                    "number": 6,
+                    "embed": "https://ok.ru/videoembed/2706880989896"
+                },
+                {
+                    "number": 5,
+                    "embed": "https://ok.ru/videoembed/2706855561928"
+                },
+                {
+                    "number": 4,
+                    "embed": "https://ok.ru/videoembed/2706845076168"
+                },
+                {
+                    "number": 3,
+                    "embed": "https://ok.ru/videoembed/2706833803976"
+                },
+                {
+                    "number": 2,
+                    "embed": "https://ok.ru/videoembed/2706817288904"
+                },
+                {
+                    "number": 1,
+                    "embed": "https://ok.ru/videoembed/2706794744520"
+                }
+            ]
+        },
+        {
+            "name": "Temporada 2",
+            "overview": "",
+            "season_number": 2,
+            "episodes": [
+                {
+                    "number": 13,
+                    "embed": "https://ok.ru/videoembed/2708106513096"
+                },
+                {
+                    "number": 12,
+                    "embed": "https://ok.ru/videoembed/2708106382024"
+                },
+                {
+                    "number": 11,
+                    "embed": "https://ok.ru/videoembed/2708106250952"
+                },
+                {
+                    "number": 10,
+                    "embed": "https://ok.ru/videoembed/2708106054344"
+                },
+                {
+                    "number": 9,
+                    "embed": "https://ok.ru/videoembed/2708105595592"
+                },
+                {
+                    "number": 8,
+                    "embed": "https://ok.ru/videoembed/2708105398984"
+                },
+                {
+                    "number": 7,
+                    "embed": "https://ok.ru/videoembed/2708093471432"
+                },
+                {
+                    "number": 6,
+                    "embed": "https://ok.ru/videoembed/2708093340360"
+                },
+                {
+                    "number": 5,
+                    "embed": "https://ok.ru/videoembed/2708093274824"
+                },
+                {
+                    "number": 4,
+                    "embed": "https://ok.ru/videoembed/2708093078216"
+                },
+                {
+                    "number": 3,
+                    "embed": "https://ok.ru/videoembed/2708092947144"
+                },
+                {
+                    "number": 2,
+                    "embed": "https://ok.ru/videoembed/2708092750536"
+                },
+                {
+                    "number": 1,
+                    "embed": "https://ok.ru/videoembed/2708092619464"
+                }
+            ]
+        },
+        {
+            "name": "Temporada 3",
+            "overview": "",
+            "season_number": 3,
+            "episodes": [
+                {
+                    "number": 13,
+                    "embed": "https://ok.ru/videoembed/2708334185160"
+                },
+                {
+                    "number": 12,
+                    "embed": "https://ok.ru/videoembed/2708333988552"
+                },
+                {
+                    "number": 11,
+                    "embed": "https://ok.ru/videoembed/2708333791944"
+                },
+                {
+                    "number": 10,
+                    "embed": "https://ok.ru/videoembed/2708333726408"
+                },
+                {
+                    "number": 9,
+                    "embed": "https://ok.ru/videoembed/2708333595336"
+                },
+                {
+                    "number": 8,
+                    "embed": "https://ok.ru/videoembed/2708333464264"
+                },
+                {
+                    "number": 7,
+                    "embed": "https://ok.ru/videoembed/2708333136584"
+                },
+                {
+                    "number": 6,
+                    "embed": "https://ok.ru/videoembed/2708333005512"
+                },
+                {
+                    "number": 5,
+                    "embed": "https://ok.ru/videoembed/2708332874440"
+                },
+                {
+                    "number": 4,
+                    "embed": "https://ok.ru/videoembed/2708332743368"
+                },
+                {
+                    "number": 3,
+                    "embed": "https://ok.ru/videoembed/2708332612296"
+                },
+                {
+                    "number": 2,
+                    "embed": "https://ok.ru/videoembed/2708331956936"
+                },
+                {
+                    "number": 1,
+                    "embed": "https://ok.ru/videoembed/2708331760328"
+                }
+            ]
+        },
+        {
+            "name": "Temporada 4",
+            "overview": "",
+            "season_number": 4,
+            "episodes": [
+                {
+                    "number": 13,
+                    "embed": "https://ok.ru/videoembed/3344604269256"
+                },
+                {
+                    "number": 12,
+                    "embed": "https://ok.ru/videoembed/3344604138184"
+                },
+                {
+                    "number": 11,
+                    "embed": "https://ok.ru/videoembed/3344603220680"
+                },
+                {
+                    "number": 10,
+                    "embed": "https://ok.ru/videoembed/3344602893000"
+                },
+                {
+                    "number": 9,
+                    "embed": "https://ok.ru/videoembed/3344602630856"
+                },
+                {
+                    "number": 8,
+                    "embed": "https://ok.ru/videoembed/3344601713352"
+                },
+                {
+                    "number": 7,
+                    "embed": "https://ok.ru/videoembed/3344601647816"
+                },
+                {
+                    "number": 6,
+                    "embed": "https://ok.ru/videoembed/3344601582280"
+                },
+                {
+                    "number": 5,
+                    "embed": "https://ok.ru/videoembed/3344601254600"
+                },
+                {
+                    "number": 4,
+                    "embed": "https://ok.ru/videoembed/3344600992456"
+                },
+                {
+                    "number": 3,
+                    "embed": "https://ok.ru/videoembed/3344600664776"
+                },
+                {
+                    "number": 2,
+                    "embed": "https://ok.ru/videoembed/3344599157448"
+                },
+                {
+                    "number": 1,
+                    "embed": "https://ok.ru/videoembed/3344597060296"
+                }
+            ]
+        },
+        {
+            "name": "Temporada 5",
+            "overview": "",
+            "season_number": 5,
+            "episodes": [
+                {
+                    "number": 1,
+                    "embed": "https://ok.ru/videoembed/3344833514184"
+                },
+                {
+                    "number": 2,
+                    "embed": "https://ok.ru/videoembed/3344833841864"
+                },
+                {
+                    "number": 3,
+                    "embed": "https://ok.ru/videoembed/3344834824904"
+                },
+                {
+                    "number": 4,
+                    "embed": "https://ok.ru/videoembed/3344835021512"
+                },
+                {
+                    "number": 5,
+                    "embed": "https://ok.ru/videoembed/3344835152584"
+                },
+                {
+                    "number": 6,
+                    "embed": "https://ok.ru/videoembed/3344836332232"
+                },
+                {
+                    "number": 7,
+                    "embed": "https://ok.ru/videoembed/3344836463304"
+                },
+                {
+                    "number": 8,
+                    "embed": "https://ok.ru/videoembed/3344837511880"
+                },
+                {
+                    "number": 9,
+                    "embed": "https://ok.ru/videoembed/3344837708488"
+                },
+                {
+                    "number": 10,
+                    "embed": "https://ok.ru/videoembed/3344837839560"
+                },
+                {
+                    "number": 11,
+                    "embed": "https://ok.ru/videoembed/3344838232776"
+                },
+                {
+                    "number": 12,
+                    "embed": "https://ok.ru/videoembed/3344838298312"
+                }
+            ]
+        }
+    ]
+}

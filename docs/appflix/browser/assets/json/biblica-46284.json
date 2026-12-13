@@ -1,0 +1,55 @@
+{
+    "id": 46284,
+    "name": "El Señor y la Sierva",
+    "poster": "https://i.imgur.com/DbWSytX.jpeg",
+    "detail": "La reina de Persia",
+    "seasons": [
+        {
+            "name": "Temporada 1",
+            "overview": "",
+            "season_number": 1,
+            "episodes": [
+                {
+                    "number": 1,
+                    "embed": "https://ok.ru/videoembed/16308221512303"
+                },
+                {
+                    "number": 2,
+                    "embed": "https://ok.ru/videoembed/16308245760623"
+                },
+                {
+                    "number": 3,
+                    "embed": "https://ok.ru/videoembed/16308265683567"
+                },
+                {
+                    "number": 4,
+                    "embed": "https://ok.ru/videoembed/16308290390639"
+                },
+                {
+                    "number": 5,
+                    "embed": "https://ok.ru/videoembed/16308319226479"
+                },
+                {
+                    "number": 6,
+                    "embed": "https://ok.ru/videoembed/16308346817135"
+                },
+                {
+                    "number": 7,
+                    "embed": "https://ok.ru/videoembed/16308386531951"
+                },
+                {
+                    "number": 8,
+                    "embed": "https://ok.ru/videoembed/16308438305391"
+                },
+                {
+                    "number": 9,
+                    "embed": "https://ok.ru/videoembed/16308528286319"
+                },
+                {
+                    "number": 10,
+                    "embed": "https://ok.ru/videoembed/16308566362735"
+                }
+            ]
+        }
+    ]
+}
