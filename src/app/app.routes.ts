@@ -12,12 +12,6 @@ export const routes: Routes = [
     {
         path: '',
         loadComponent: () => import('./pages/main-page/main-page'),
-        children: [
-            {
-                path: '',
-                loadComponent: () => import('./pages/tvs/view-tvs-page/view-tvs-page')
-            }
-        ]
     },  
     {
         path: '**',

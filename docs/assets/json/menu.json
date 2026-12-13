@@ -6,7 +6,7 @@
             {
                 "label": "Latanime",
                 "icon": "pi pi-list",
-                "url": "./#/animes/latanime"
+                "url": "#/animes/latanime"
             }
         ]
     },

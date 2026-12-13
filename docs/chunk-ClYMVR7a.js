@@ -1,1 +1,0 @@
-import{H as To,Yr as i,jn as Tr,zr as w}from"./main-KYSMC6IY.js";var s=class t{http=w(To);getSeriesBliblicas(i$1=1){return this.http.get(`${i.url_assets}biblica.json`)}getOneSeriesBliblicas(i$2){return this.http.get(`${i.url_assets}biblica-${i$2}.json`)}static ɵfac=function(o){return new(o||t)};static ɵprov=Tr({token:t,factory:t.ɵfac})};export{s as t};
