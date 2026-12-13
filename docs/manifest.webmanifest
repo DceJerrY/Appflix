@@ -1,6 +1,7 @@
 {
   "name": "appflix",
   "short_name": "appflix",
+  "id": "./",
   "display": "standalone",
   "scope": "./",
   "start_url": "./",
