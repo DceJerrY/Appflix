@@ -5,6 +5,7 @@ import { ActivatedRoute } from '@angular/router';
 import { PrimengModule } from '../../../PrimeNG/primeng-module';
 import { ReligionServices } from '../../../services/series/religion-services';
 import { DomSanitizer, SafeResourceUrl } from '@angular/platform-browser';
+import { EpisodeBiblicaEntity } from '../../../entitys/biblica/biblica-entity';
 
 @Component({
   imports: [PrimengModule, FormsModule],
@@ -19,7 +20,7 @@ export default class ViewReligionPage {
   private route = inject(ActivatedRoute);
 
   idTemp = signal<number>(1)
-  urlVideo = signal<string>('')
+  urlVideo = signal<EpisodeBiblicaEntity| null>(null);
 
   rxInfoCard = rxResource({
     stream: () => this.service.getOneSeriesBliblicas(Number(this.route.snapshot.paramMap.get('id')))
@@ -29,16 +30,23 @@ export default class ViewReligionPage {
     this.idTemp.update(() => temp);
   }
 
-  setUrlVideo(embed: string) {
-    this.urlVideo.update(() => embed);
+  setUrlVideo(item: EpisodeBiblicaEntity) {
+    this.urlVideo.update(() => item);
   }
 
   loadPageVideoLa(): SafeResourceUrl {
-    return this.sanitizer.bypassSecurityTrustResourceUrl(this.urlVideo());
+    return this.sanitizer.bypassSecurityTrustResourceUrl(this.urlVideo()!.embed);
   }
 
   getepisodesSortedByNumber(temp: number) {
     return [...(this.rxInfoCard.value()?.seasons[temp]?.episodes ?? [])]
       .sort((a, b) => Number(a.number) - Number(b.number));
+  }
+
+  viewVideo(ver:number){
+    console.log(this.urlVideo());
+    let cap = this.rxInfoCard.value()?.seasons[this.idTemp()].episodes.find(x=> x.number == (this.urlVideo()!.number + ver));
+    
+    console.log(cap)
   }
 }
