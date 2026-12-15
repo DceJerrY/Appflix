@@ -20,7 +20,7 @@ export default class ViewReligionPage {
   private route = inject(ActivatedRoute);
 
   idTemp = signal<number>(1)
-  urlVideo = signal<EpisodeBiblicaEntity| null>(null);
+  urlVideo = signal<EpisodeBiblicaEntity | null>(null);
 
   rxInfoCard = rxResource({
     stream: () => this.service.getOneSeriesBliblicas(Number(this.route.snapshot.paramMap.get('id')))
@@ -43,10 +43,10 @@ export default class ViewReligionPage {
       .sort((a, b) => Number(a.number) - Number(b.number));
   }
 
-  viewVideo(ver:number){
-    console.log(this.urlVideo());
-    let cap = this.rxInfoCard.value()?.seasons[this.idTemp()].episodes.find(x=> x.number == (this.urlVideo()!.number + ver));
-    
-    console.log(cap)
+  viewVideo(ver: number) {
+    const numEpi = (this.urlVideo()!.number + ver);
+    const episodeo = (this.rxInfoCard.value()?.seasons[this.idTemp() - 1].episodes.find(x => x.number === numEpi));
+    console.log(episodeo);
+    this.setUrlVideo(episodeo!);
   }
 }
