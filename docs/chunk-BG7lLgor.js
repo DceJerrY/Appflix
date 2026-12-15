@@ -1,1 +1,0 @@
-import{Jt as Fc,Pr as uI,bn as Pc,pn as MD}from"./main-23UMJRLZ.js";var a=class n{static ɵfac=function(e){return new(e||n)};static ɵcmp=uI({type:n,selectors:[[`animes-page`]],decls:2,vars:0,template:function(e,p){e&1&&(Pc(0,`p`),MD(1,`animes-page works!`),Fc())},encapsulation:2})};export{a as default};
