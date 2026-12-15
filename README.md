@@ -36,6 +36,12 @@ ng build
 
 This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
 
+## Continuous deployment to GitHub Pages
+
+The workflow in `.github/workflows/deploy.yml` builds and deploys the app to GitHub Pages whenever changes are pushed to `develop`. It also supports manual runs from the Actions tab. The build sets the base URL from the repository name, which is needed for a GitHub Pages project site.
+
+In the repository settings, open **Pages** and set the build and deployment source to **GitHub Actions**. The first deployment will publish the app at `https://<owner>.github.io/<repository>/`.
+
 ## Running unit tests
 
 To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:

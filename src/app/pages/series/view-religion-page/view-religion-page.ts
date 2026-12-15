@@ -35,7 +35,7 @@ export default class ViewReligionPage {
   }
 
   loadPageVideoLa(): SafeResourceUrl {
-    return this.sanitizer.bypassSecurityTrustResourceUrl(this.urlVideo()!.embed);
+    return this.sanitizer.bypassSecurityTrustResourceUrl(this.urlVideo()?.embed??'');
   }
 
   getepisodesSortedByNumber(temp: number) {
@@ -44,7 +44,8 @@ export default class ViewReligionPage {
   }
 
   viewVideo(ver: number) {
-    const episodeo = (this.rxInfoCard.value()?.seasons[this.idTemp() - 1].episodes.find(x => x.number === numEpi));
+    const numEpisode = this.urlVideo()!.number + ver;
+    const episodeo = (this.rxInfoCard.value()?.seasons[this.idTemp() - 1].episodes.find(x => x.number === numEpisode));
     this.setUrlVideo(episodeo!);
   }
 }
