@@ -44,9 +44,7 @@ export default class ViewReligionPage {
   }
 
   viewVideo(ver: number) {
-    const numEpi = (this.urlVideo()!.number + ver);
     const episodeo = (this.rxInfoCard.value()?.seasons[this.idTemp() - 1].episodes.find(x => x.number === numEpi));
-    console.log(episodeo);
     this.setUrlVideo(episodeo!);
   }
 }
