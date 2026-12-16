@@ -1,6 +1,6 @@
 {
   "configVersion": 1,
-  "timestamp": 1797419330363,
+  "timestamp": 1797422211540,
   "index": "/index.html",
   "assetGroups": [
     {
@@ -48,7 +48,6 @@
       "urls": [
         "/assets/img/bienvenido.png",
         "/assets/img/logo.png",
-        "/assets/img/logo2.png",
         "/icons/icon-128x128.png",
         "/icons/icon-144x144.png",
         "/icons/icon-152x152.png",
@@ -69,7 +68,6 @@
   "hashTable": {
     "/assets/img/bienvenido.png": "c0692864ea70efe35e60fea1bf79da27af66e28a",
     "/assets/img/logo.png": "a25bc86d0a0130fdaaf549a7aca79d0c399cb32e",
-    "/assets/img/logo2.png": "80d77dce521807c3e0d726d8ec3426598e9fc708",
     "/chunk-AjXtr7N9.js": "b303f7222dc4d82f502cadeb0d2187c120118ac7",
     "/chunk-B08Dqf_h.js": "cacf663c4e5281490c3f372afbc04ffba0a3dc72",
     "/chunk-B10AKesB.js": "4b282ac6a5082de4d1e0f9ac8ffd41bf04bd6aa0",
@@ -90,15 +88,15 @@
     "/chunk-oQmUEqrX.js": "f8f09f5f4140e35b387c51737183ed1b3b34f7eb",
     "/chunk-y_PfUV-j.js": "4335322da809f7027615971be281b94748ea6405",
     "/favicon.ico": "139dae42e48ea9578bf4ab61bf004e30efbbe156",
-    "/icons/icon-128x128.png": "f912963bdc6d5a38d8f1dd0afbaab2ce8d657acb",
-    "/icons/icon-144x144.png": "b155fd5f2fd5d2ea7760721063003c4cd95fd783",
-    "/icons/icon-152x152.png": "eae6e0f0c8afb8aaae339e2a569b43e9238e5e6c",
-    "/icons/icon-192x192.png": "15c4180454633880d98674aa7394656196c91584",
-    "/icons/icon-384x384.png": "94a915751ef6c9282df9aea405ad679230631814",
-    "/icons/icon-512x512.png": "1de182f76f7329dfa8f9fcdd1fdcdd695bea6a99",
-    "/icons/icon-72x72.png": "aa88a6096bd973be7f6d7a5489bfa6bc2463f8c4",
-    "/icons/icon-96x96.png": "7fb8f59c30ce2ff12c700321a0b39e14b3dc8f95",
-    "/index.html": "4aca481a4f7f96ffc310eafcee2de762bea7a179",
+    "/icons/icon-128x128.png": "3e4bda9bd43cf357080603ae414e0b66188922fe",
+    "/icons/icon-144x144.png": "9a8b380388980861aefa887c1c89252be1a2e95b",
+    "/icons/icon-152x152.png": "8065849ca617796c4d9423b57c1c39b051cea057",
+    "/icons/icon-192x192.png": "fa0211f5adaf488de3e161d3f86d43dae1a81ed3",
+    "/icons/icon-384x384.png": "18828d506bfdc02a800946f3c10cdc7d69aaedbf",
+    "/icons/icon-512x512.png": "0d0a00560dddb657500de0ad5b436f884a5ff549",
+    "/icons/icon-72x72.png": "ce6d1f66f6350b8b3ce5f1181a5a49a671e407ac",
+    "/icons/icon-96x96.png": "513394c9ab7b01a649f2571ad94d1235f187b62c",
+    "/index.html": "18f3e6abd809308c6c194b213bc9f83a6c3cd2a4",
     "/main-MCTP3ZKU.js": "bf589dc689d910c9fc549b94947346dd0ebd338c",
     "/manifest.webmanifest": "e9b1cf4c16ec530a89216ef679fc0ed98959dfea",
     "/media/primeicons-4GST5W3O.woff2": "837c1279b6af9d297f34fdb43e6fcc9206a79f32",
