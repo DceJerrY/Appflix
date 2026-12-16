@@ -1,0 +1,1 @@
+import{Cn as Pc,Gt as Fc,ar as dI,hn as ND}from"./main-MCTP3ZKU.js";var a=class n{static ɵfac=function(e){return new(e||n)};static ɵcmp=dI({type:n,selectors:[[`animes-page`]],decls:2,vars:0,template:function(e,p){e&1&&(Pc(0,`p`),ND(1,`animes-page works!`),Fc())},encapsulation:2})};export{a as default};
